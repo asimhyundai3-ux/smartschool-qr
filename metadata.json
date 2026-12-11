@@ -1,0 +1,6 @@
+{
+  "name": "SmartSchool QR",
+  "description": "Offline-first school QR attendance, roster timing, parent alerts, teacher directory, and fee management app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
